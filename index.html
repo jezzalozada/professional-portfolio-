@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Jezza May Lozada — Portfolio</title>
+
+
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Poppins:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+  <header>
+    <div class="brand">
+      <div>Jezza May <span class="surname">Lozada</span></div>
+      <div class="role">Designer • Front-End</div>
+    </div>
+
+    <nav class="main-nav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#works">Works</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button id="menuBtn" class="hambtn" aria-label="Open menu">☰</button>
+  </header>
+
+
+  <div id="navDrawer" class="nav-drawer" aria-hidden="true">
+    <div class="panel">
+      <button id="closeNav" class="close">✕</button>
+      <nav class="drawer-links">
+        <a href="#home" class="drawer-link">Home</a>
+        <a href="#about" class="drawer-link">About</a>
+        <a href="#works" class="drawer-link">Works</a>
+        <a href="#contact" class="drawer-link">Contact</a>
+      </nav>
+    </div>
+  </div>
+
+
+  <main id="home">
+    <section class="hero">
+      <div class="greetings">Hello, I'm</div>
+      <h1 class="name">Jezza May Lozada</h1>
+      <p class="tagline">Graphic Designer & Front-End Developer — I create clean, modern, and visually appealing digital designs.</p>
+
+      <div class="cta">
+        <button id="viewWorks" class="btn primary">View My Works</button>
+        <button id="seeSkills" class="btn secondary">See Skills</button>
+      </div>
+
+      <div class="hero-grid">
+        <div class="initial">J</div>
+
+        <div class="profile-card">
+          <div class="avatar">
+            <!-- Put a photo file at assets/your-photo.jpg -->
+            <img src="/1764932561568.jpg" id="profileImage">
+          </div>
+          <div class="profile-info">
+            <h3>Jezza Lozada</h3>
+            <p class="muted">Designer & Front-End</p>
+            <p>I build responsive interfaces and design visuals for web and mobile.</p>
+            <div class="profile-actions">
+              
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="card">
+        <h2>About Me</h2>
+        <p class="muted">I enjoy clean interfaces, small animations, and writing maintainable code.</p>
+
+        <h4>Skills</h4>
+        <div class="skills">
+          <span class="skill">HTML</span>
+          <span class="skill">CSS</span>
+          <span class="skill">JavaScript</span>
+          <span class="skill">React (learning)</span>
+          
+        </div>
+      </div>
+    </section>
+
+    <section id="works" class="section">
+      <div class="card">
+        <h2>Selected Works</h2>
+        <div class="projects">
+          <article class="project">
+            <img src="/Messenger_creation_4CC6E141-28A6-4374-8DE4-EDBF3D0CB991.jpeg" alt="Jezza photo" alt="Project 1">
+            <div>
+              <strong>Branding & Landing</strong>
+              <div class="muted">Modern landing for a small brand.</div>
+            </div>
+          </article>
+
+          <article class="project">
+            <img src="/Messenger_creation_98F21563-A40C-4E2B-9204-0972664F1708.jpeg" alt="Project 2">
+            <div>
+              <strong>Portfolio UI</strong>
+              <div class="muted">Mobile-first portfolio sample.</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="card contact-card">
+        <h2>Contact Me</h2>
+        <p class="muted">Reach me by social or email.</p>
+
+        <div class="contact-list">
+          <a class="social" href=https://www.facebook.com/jezza.lozada.7" target="_blank" rel="noopener">Facebook</a>
+          <a class="social" href="https://www.instagram.com/jzz_my?igsh=MTJscDAya2I2d3AydA==&utm_source=ig_contact_invite" target="_blank" rel="noopener">Instagram</a>
+          <button class="social" onclick="lozadajezza16@gmail.com()">Gmail</button>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p class="muted">© Jezza Lozada — Built with HTML, CSS & JavaScript</p>
+    </footer>
+  </main>
+
+  <!-- Link to JS -->
+  <script src="script.js"></script>
+</body>
+</html>

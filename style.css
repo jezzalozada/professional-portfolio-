@@ -1,0 +1,97 @@
+:root{
+  --bg:#fff8fb;
+  --accent:#c9a7f0;
+  --accent-2:#7b5cf1;
+  --muted:#6b6b6b;
+  --card:#ffffff;
+  --shadow:0 18px 35px rgba(124,90,177,0.12);
+  --radius-lg:22px;
+  --teal-900: #1b2b2b;
+}
+
+
+*{box-sizing:border-box}
+body{
+  margin:0; font-family:"Poppins",system-ui,-apple-system,Segoe UI,Roboto,Arial;
+  background: linear-gradient(180deg,var(--bg), #f6eef8 60%);
+  color:#111; -webkit-font-smoothing:antialiased;
+}
+
+
+header{
+  position:sticky; top:12px; z-index:40; display:flex; justify-content:space-between; align-items:center;
+  padding:14px 18px; margin:0 12px; background:rgba(255,255,255,0.95); border-radius:18px;
+  box-shadow:0 10px 25px rgba(25,20,40,0.06);
+}
+.brand{ display:flex; gap:8px; align-items:center; font-family:"Baloo 2", cursive; font-weight:700; font-size:18px; }
+.surname{ color:var(--accent); font-weight:800; }
+.role{ font-size:12px; color:var(--muted); margin-left:8px; }
+
+.main-nav{ display:flex; gap:18px; align-items:center }
+.main-nav a{ font-weight:600; color:#222; padding:6px 8px; border-radius:8px }
+
+.hambtn{ display:none; background:transparent; border:0; font-size:22px }
+
+
+.hero{ padding:36px 18px; text-align:center; max-width:920px; margin:28px auto 10px; }
+.greetings{ font-family:"Baloo 2", cursive; font-size:28px; color:var(--accent-2) }
+.name{ font-family:"Baloo 2", cursive; font-size:48px; margin:6px 0; color:var(--teal-900) }
+.tagline{ color:var(--muted); max-width:760px; margin:12px auto; font-style:italic }
+
+.cta{ display:inline-grid; gap:12px; grid-auto-flow:column; margin-top:12px; }
+.btn{ padding:12px 20px; border-radius:14px; border:0; cursor:pointer; font-weight:700; }
+.btn.primary{ background:var(--accent); color:#fff; box-shadow:0 10px 20px rgba(123,92,241,0.14) }
+.btn.secondary{ background:transparent; color:#222; border:2px solid rgba(0,0,0,0.06) }
+
+.hero-grid{ display:grid; grid-template-columns:1fr; gap:18px; margin-top:22px; align-items:start }
+.initial{ font-family:"Baloo 2", cursive; font-size:84px; color:var(--accent-2); border-left:6px solid var(--accent-2); padding-left:14px; max-width:200px; margin:10px auto; }
+
+.profile-card{ background:var(--card); padding:14px; border-radius:20px; box-shadow:var(--shadow); display:flex; gap:14px; align-items:center; }
+.avatar{ width:120px; height:120px; border-radius:14px; overflow:hidden; flex:0 0 120px; display:flex; align-items:center; justify-content:center; background:linear-gradient(180deg,#fff,#f2eaff) }
+.avatar img{ width:100%; height:100%; object-fit:cover; }
+
+.profile-info h3{ margin:0 0 6px }
+.muted{ color:var(--muted) }
+
+
+.section{ max-width:920px; margin:28px auto; padding:18px }
+.card{ background: linear-gradient(180deg, rgba(255,255,255,0.95), rgba(255,255,255,0.92)); border-radius:var(--radius-lg); padding:22px; box-shadow:0 14px 30px rgba(60,40,80,0.06); }
+
+.skills{ display:flex; gap:10px; flex-wrap:wrap; margin-top:8px }
+.skill{ background:linear-gradient(180deg,#f2eaff,#efe4ff); padding:8px 10px; border-radius:12px; font-weight:600 }
+
+.projects{ display:grid; gap:12px; margin-top:12px; grid-template-columns:1fr }
+.project{ display:flex; gap:12px; align-items:center; padding:10px; border-radius:12px; background:linear-gradient(180deg,#fff,#fbf7ff) }
+.project img{ width:88px; height:66px; object-fit:cover; border-radius:8px }
+
+
+.contact-card{ text-align:center }
+.contact-list{ display:flex; flex-direction:column; gap:12px; align-items:center; margin-top:12px }
+.social{ width:80%; display:inline-block; text-align:center; padding:12px; border-radius:14px; background:var(--accent); color:#fff; font-weight:700; text-decoration:none }
+
+
+footer{ text-align:center; padding:22px 12px; color:var(--muted) }
+
+
+@media(min-width:720px){
+  .hero-grid{ grid-template-columns:220px 1fr; align-items:center; gap:28px }
+  .projects{ grid-template-columns:repeat(2,1fr) }
+  .hambtn{ display:none }
+}
+@media(max-width:719px){
+  .main-nav{ display:none }
+  .hambtn{ display:block }
+  header{ padding:10px 14px }
+  .social{ width:68% }
+}
+
+
+.nav-drawer{ position:fixed; inset:0; display:none; align-items:flex-start; justify-content:flex-end; z-index:50; }
+.nav-drawer.show{ display:flex }
+.nav-drawer .panel{ width:260px; background:linear-gradient(180deg,#fff,#f8f0ff); padding:18px; box-shadow:-12px 0 40px rgba(10,10,20,0.08); border-top-left-radius:12px; border-bottom-left-radius:12px; }
+.close{ background:transparent; border:0; font-size:20px; float:right }
+.drawer-links{ margin-top:28px; display:flex; flex-direction:column; gap:10px }
+.drawer-links a{ color:#222; font-weight:600; text-decoration:none }
+
+
+.project:hover{ transform:translateY(-4px); transition:transform .18s ease }
